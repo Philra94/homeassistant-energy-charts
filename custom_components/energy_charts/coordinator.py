@@ -290,11 +290,7 @@ class EnergyChartsDataUpdateCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             # Convert to historical format
             for series in response.data_series:
                 source_key = series.key.lower()
-                history[source_key] = [
-                    (datetime.fromtimestamp(ts / 1000), float(val))
-                    for ts, val in series.data
-                    if val is not None
-                ]
+                history[source_key] = series.get_data_points()
 
         except Exception as err:
             _LOGGER.warning("Failed to fetch historical data: %s", err)
