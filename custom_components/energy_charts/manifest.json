@@ -1,12 +1,12 @@
 {
   "domain": "energy_charts",
   "name": "Energy-Charts",
-  "codeowners": ["@philipprau"],
+  "codeowners": ["@Philra94"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/philipprau/homeassistant-energy-charts",
+  "documentation": "https://github.com/Philra94/homeassistant-energy-charts",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/philipprau/homeassistant-energy-charts/issues",
+  "issue_tracker": "https://github.com/Philra94/homeassistant-energy-charts/issues",
   "requirements": [
     "pydantic>=2.0.0,<3.0.0"
   ],
