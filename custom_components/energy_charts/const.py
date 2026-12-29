@@ -47,6 +47,7 @@ SUPPORTED_COUNTRIES: Final = {
     "be": "Belgium",
     "pl": "Poland",
     "cz": "Czech Republic",
+    "se": "Sweden",
 }
 
 # Energy Source Categories
