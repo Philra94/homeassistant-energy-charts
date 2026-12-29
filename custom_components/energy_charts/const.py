@@ -39,7 +39,6 @@ UPDATE_INTERVAL_MONTH: Final = timedelta(minutes=60)
 
 # Countries
 SUPPORTED_COUNTRIES: Final = {
-    "se": "Sweden",
     "de": "Germany",
     "at": "Austria",
     "ch": "Switzerland",
@@ -48,6 +47,7 @@ SUPPORTED_COUNTRIES: Final = {
     "be": "Belgium",
     "pl": "Poland",
     "cz": "Czech Republic",
+    "se": "Sweden",
 }
 
 # Energy Source Categories
